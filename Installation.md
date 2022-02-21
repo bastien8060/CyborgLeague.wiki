@@ -11,7 +11,7 @@ Though you don't have to, having another program doing all the AI stuff will let
 - Firstly, you will need to have Python3.7 or higher installed. (Can be found on the Microsoft Store or here on [www.python.org](https://www.python.org/downloads/))
 - Lastly, you will need to install certain modules, which can be installed by running in a console/terminal:
 ```bash
-pip install asyncio colorama mss numpy opencv_python pynput requests scikit-image pywin32 win32gui
+pip install asyncio colorama mss numpy opencv_python pynput requests scikit-image pywin32
 ```
 
 
